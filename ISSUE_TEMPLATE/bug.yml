@@ -1,0 +1,22 @@
+name: Bug
+description: Something doesn't work as documented.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen
+      description: The commands or steps, as exactly as you can.
+      render: sh
+  - type: input
+    id: version
+    attributes:
+      label: Version and operating system
+    validations:
+      required: true
