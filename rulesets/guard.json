@@ -29,11 +29,11 @@
         "do_not_enforce_on_create": false,
         "required_status_checks": [
           {
-            "context": "Lint workflows",
+            "context": "workflows",
             "integration_id": 15368
           },
           {
-            "context": "Scan for secrets",
+            "context": "secrets",
             "integration_id": 15368
           }
         ]
